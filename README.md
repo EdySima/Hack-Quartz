@@ -54,9 +54,8 @@ pip install -r requirements.txt
 ```
 
 3. **Configure the database:**
-```text
 The application is configured to use SQLite3 by default for simplicity. If you prefer MySQL, uncomment and configure the MySQL database settings in settings.py (database name, credentials, and host/port), and ensure a MySQL server (such as XAMPP) is running before executing migrations or starting the application.
-```
+
 
 4. **Apply database migrations:**
 ```bash
